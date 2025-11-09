@@ -1,0 +1,32 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.button-container{
+  width: 50%;
+  height: 200px;
+  background-color: antiquewhite;
+}
+.main-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.button-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+}
+.color-btn{
+    margin-right: 20px;
+    padding: 10px;
+    font-size: 1.2rem;
+    
+}
+.color-change-line{
+  text-align: center;
+    font-size: 1.8rem;
+    margin-top: 20px;
+}
